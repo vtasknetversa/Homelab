@@ -1,0 +1,36 @@
+# Secrets and local environment files
+.env
+*.env
+!.env.example
+*secret*
+*token*
+*key*
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# VM disk images, ISOs, container volumes, and large media/data
+*.qcow2
+*.raw
+*.vmdk
+*.iso
+*.img
+*.tar
+*.tar.gz
+*.zip
+/volumes/
+/data/
